@@ -1,0 +1,123 @@
+*{box-sizing:border-box}
+:root{--bg:#090a0b;--text:#f1f0ed;--muted:#929496;--line:rgba(255,255,255,.11);--gold:#c9b18b}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif}
+body.locked{overflow:hidden}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+button{color:inherit}
+.progress-line{position:fixed;z-index:50;top:0;left:0;width:100%;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left}
+.header{position:absolute;z-index:5;top:0;left:0;width:100%;height:80px;padding:0 7%;display:flex;align-items:center;justify-content:space-between}
+.brand{font:600 27px "Playfair Display",serif;letter-spacing:-1.5px}.brand span,.about-logo span{color:var(--gold)}
+.header nav{display:flex;gap:34px;margin-left:80px}.header nav a{font-size:11px;color:#96989a;transition:color .2s}.header nav a:hover,.header nav a.active{color:var(--text)}
+.header-right{display:flex;align-items:center;gap:18px}.header-right span{font-size:8px;letter-spacing:1.5px;color:#77797b}
+#themeToggle{width:30px;height:30px;border:1px solid var(--line);border-radius:50%;background:transparent;cursor:pointer}
+.hero{position:relative;isolation:isolate;min-height:740px;height:100vh;max-height:980px;display:flex;align-items:center;overflow:hidden}
+.grid-bg{position:absolute;z-index:-2;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:74px 74px;mask-image:radial-gradient(ellipse at 68% 48%,#000 18%,transparent 82%)}
+.glow{position:absolute;z-index:-1;right:5%;top:10%;width:650px;height:650px;border-radius:50%;background:radial-gradient(circle,rgba(83,94,99,.16),transparent 68%);filter:blur(20px)}
+.hero-copy{position:relative;z-index:3;width:47%;max-width:650px;padding:25px 0 0 9%}
+.eyebrow{font-size:9px;letter-spacing:2px;color:#a3a4a5}.eyebrow i{display:inline-block;width:6px;height:6px;margin-right:8px;border-radius:50%;background:var(--gold)}
+.hero h1{margin:27px 0 20px;font:500 clamp(58px,6vw,91px)/.99 "Playfair Display",serif;letter-spacing:-4px}
+.hero h1 em,.section-head h2 em,.about h2 em{color:#c9c5bd;font-weight:500}
+.intro{max-width:350px;color:#a1a2a4;font-size:12px;line-height:1.9}
+.hero-actions{display:flex;align-items:center;gap:24px;margin-top:27px}
+.main-link{display:inline-flex;align-items:center;gap:24px;padding:13px 17px;border-radius:30px;background:#f1f0ed;color:#151617;font-size:10px;transition:transform .25s,background .25s}
+.main-link:hover{transform:translateY(-3px);background:var(--gold)}.main-link b{font-size:15px}
+.quiet-link{font-size:10px;color:#a7a8a9}.quiet-link:hover{color:white}
+.hero-meta{display:flex;align-items:center;gap:12px;margin-top:42px;color:#85878a;font-size:8px;letter-spacing:1px}.hero-meta i{width:1px;height:12px;background:#454649}
+.reel{position:absolute;top:12%;right:1%;width:60%;height:76%;perspective:1100px;transform-style:preserve-3d}
+.orbit{position:absolute;left:50%;top:50%;width:82%;height:48%;border:1px solid rgba(255,255,255,.07);border-radius:50%;transform:translate(-50%,-50%) rotate(-16deg)}
+.orbit-two{width:68%;height:75%;transform:translate(-50%,-50%) rotate(65deg);border-color:rgba(255,255,255,.045)}
+.reel-word{position:absolute;color:rgba(255,255,255,.22);font-size:8px;letter-spacing:2px}.word-one{top:20%;left:8%}.word-two{top:70%;left:45%}.word-three{right:8%;top:43%}
+.reel-card{position:absolute;padding:0;border:1px solid rgba(255,255,255,.16);border-radius:5px;overflow:hidden;background:#17191a;box-shadow:0 18px 50px rgba(0,0,0,.38);cursor:pointer;animation:float 7s ease-in-out infinite;transition:border-color .3s,box-shadow .3s}
+.reel-card img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.86);transition:transform .7s,filter .4s}
+.reel-card:hover{z-index:8;border-color:var(--gold);box-shadow:0 25px 65px rgba(0,0,0,.6)}
+.reel-card:hover img{transform:scale(1.07);filter:saturate(1.1)}
+.r1{width:145px;height:190px;left:46%;top:28%;transform:rotate(-5deg);animation-delay:-.8s}
+.r2{width:105px;height:142px;left:26%;top:39%;transform:rotate(7deg);animation-delay:-2.1s}
+.r3{width:132px;height:190px;right:9%;top:13%;transform:rotate(3deg);animation-delay:-3.4s}
+.r4{width:155px;height:112px;right:4%;bottom:14%;transform:rotate(-5deg);animation-delay:-1.4s}
+.r5{width:116px;height:150px;left:66%;bottom:9%;transform:rotate(5deg);animation-delay:-4.2s}
+.r6{width:95px;height:125px;left:8%;top:27%;transform:rotate(-8deg);animation-delay:-2.8s}
+.r7{width:88px;height:120px;left:34%;bottom:13%;transform:rotate(-6deg);animation-delay:-5s}
+.r8{width:112px;height:145px;right:29%;top:12%;transform:rotate(8deg);animation-delay:-3s}
+.r9{width:95px;height:130px;right:0;top:45%;transform:rotate(7deg);animation-delay:-1.8s}
+.r10{width:78px;height:108px;left:18%;bottom:16%;transform:rotate(5deg);animation-delay:-4.8s}
+@keyframes float{0%,100%{margin-top:0}50%{margin-top:-12px}}
+.reel-note{position:absolute;right:2%;bottom:2%;font-size:8px;letter-spacing:1.5px;color:#77797b}.reel-note:first-letter{color:var(--gold)}
+.hero-bottom{position:absolute;left:9%;right:7%;bottom:34px;display:flex;align-items:center;gap:15px;color:#77797b;font-size:8px;letter-spacing:1.7px}
+.hero-bottom div{width:75px;height:1px;background:#3b3d3f;overflow:hidden}.hero-bottom div i{display:block;width:30px;height:1px;background:var(--gold);animation:lineMove 2s infinite}
+@keyframes lineMove{from{transform:translateX(-30px)}to{transform:translateX(80px)}}
+.page-no{margin-left:auto;color:#b4b5b5}.page-no b{color:#5d6061;font-weight:400}
+.archive{padding:125px 8% 135px;background:#0d0f10;border-top:1px solid rgba(255,255,255,.05)}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:55px}
+.section-head h2,.about h2{margin:16px 0 0;font:500 clamp(46px,5.5vw,76px)/1.05 "Playfair Display",serif;letter-spacing:-2.5px}
+.section-head>p{margin:0 2% 5px 0;color:#898b8c;font-size:11px;line-height:1.8}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:25px}
+.filters{display:flex;align-items:center;flex-wrap:wrap;gap:25px}
+.filter{padding:4px 0;border:0;background:none;color:#85878a;font-size:10px;cursor:pointer}.filter:hover,.filter.active{color:var(--text)}.filter small{margin-left:4px;color:var(--gold);font-size:8px}
+.search{display:flex;align-items:center;gap:8px;width:190px;border-bottom:1px solid #414345;padding:6px 0;color:var(--gold)}
+.search input{width:100%;border:0;outline:0;background:transparent;color:var(--text);font-size:10px}.search input::placeholder{color:#77797b}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:175px;gap:12px}
+.photo{position:relative;min-height:220px;grid-row:span 2;overflow:hidden;background:#1a1c1d;opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.photo.visible{opacity:1;transform:translateY(0)}.photo.tall{grid-row:span 3}.photo.wide{grid-column:span 2}
+.photo-image{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer}
+.photo-image img{width:100%;height:100%;display:block;object-fit:cover;filter:brightness(.83) saturate(.88);transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .35s}
+.photo:hover .photo-image img{transform:scale(1.06);filter:brightness(.98) saturate(1)}
+.photo:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.82));pointer-events:none}
+.caption{position:absolute;z-index:2;left:20px;right:15px;bottom:17px;pointer-events:none}
+.caption span{color:#d0b58c;font-size:8px;letter-spacing:1.5px}.caption h3{margin:7px 0 3px;font:500 23px "Playfair Display",serif}.caption small{color:#c5c5c1;font-size:9px}
+.save{position:absolute;z-index:3;top:12px;right:12px;width:32px;height:32px;border:1px solid rgba(255,255,255,.45);border-radius:50%;background:rgba(0,0,0,.3);color:white;cursor:pointer;opacity:0;transition:opacity .2s}
+.photo:hover .save,.save.saved{opacity:1}.save.saved{color:#efa9a1}.photo.hidden{display:none}
+.empty{display:none;padding:50px 0;text-align:center;color:var(--muted);font-size:12px}
+.about{padding:125px 20px 130px;background:#151718;text-align:center}.about-logo{margin-bottom:35px;font:600 32px "Playfair Display",serif;letter-spacing:-2px}
+.about h2{margin-top:20px}.about>p:not(.eyebrow){max-width:490px;margin:24px auto 0;color:#a0a2a2;font-size:12px;line-height:1.9}
+.about>a{display:inline-block;margin-top:35px;color:var(--gold);font-size:9px;letter-spacing:1.5px}
+footer{display:flex;align-items:center;justify-content:space-between;padding:27px 8%;color:#77797b;font-size:8px;letter-spacing:1.3px}footer .brand{color:var(--text);font-size:23px}
+.viewer{position:fixed;z-index:60;inset:0;display:flex;align-items:center;justify-content:center;padding:60px 95px;background:rgba(5,6,7,.97);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.viewer.open{opacity:1;visibility:visible}.viewer figure{width:min(900px,100%);max-height:100%;margin:0;display:flex;flex-direction:column;align-items:center}
+.viewer figure img{max-width:100%;max-height:calc(100vh - 170px);object-fit:contain;transition:transform .3s}.viewer figure img.zoomed{transform:scale(1.35);cursor:zoom-out}
+.viewer figcaption{display:flex;align-items:end;gap:20px;width:100%;padding-top:15px}.viewer figcaption div{margin-right:auto}.viewer figcaption span{color:var(--gold);font-size:8px;letter-spacing:1.5px}
+.viewer h3{margin:5px 0 0;font:500 25px "Playfair Display",serif}.viewer figcaption p{color:#999b9c;font-size:10px}
+.close,.arrow{position:absolute;border:0;background:transparent;color:#e7e5e0;cursor:pointer}.close{top:22px;right:32px;font-size:35px}.arrow{top:50%;font-size:30px}.prev{left:28px}.next{right:28px}.close:hover,.arrow:hover{color:var(--gold)}
+body.light{--bg:#e9e7e1;--text:#171819;--line:rgba(0,0,0,.15);background:var(--bg);color:var(--text)}
+body.light .hero{background:#e9e7e1}body.light .grid-bg{background-image:linear-gradient(rgba(0,0,0,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.055) 1px,transparent 1px)}
+body.light .archive{background:#e9e7e1}body.light .about{background:#dedbd3}body.light .section-head>p,body.light .intro,body.light .quiet-link{color:#66696b}
+body.light footer .brand{color:var(--text)}
+@media(max-width:1050px){.hero-copy{width:48%;padding-left:6%}.reel{right:-6%;width:62%}.gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){
+.header{height:70px;padding:0 6%}.header nav{gap:16px;margin:0}.header nav a{font-size:9px}.header-right span{display:none}
+.hero{min-height:850px;height:auto;max-height:none;align-items:flex-start}.hero-copy{width:100%;padding:145px 7% 0}.hero h1{font-size:clamp(54px,13vw,78px);letter-spacing:-3px}
+.hero-meta{flex-wrap:wrap;gap:9px;margin-top:28px}.reel{top:465px;right:0;width:100%;height:330px}
+.r1{width:100px;height:135px;left:42%;top:23%}.r2{width:75px;height:100px;left:20%;top:30%}.r3{width:90px;height:125px;right:7%;top:4%}.r4{width:110px;height:78px;right:4%;bottom:5%}.r5{width:80px;height:105px;left:65%;bottom:4%}.r6{width:70px;height:95px;left:4%;top:8%}.r7{width:65px;height:88px;left:30%;bottom:4%}.r8{width:78px;height:100px;right:29%;top:2%}.r9{width:65px;height:88px;right:0;top:42%}.r10{width:60px;height:80px;left:12%;bottom:4%}
+.hero-bottom{left:7%;right:7%;bottom:17px}.archive{padding:85px 6%}.section-head{display:block;margin-bottom:35px}.section-head>p{margin-top:18px}.controls{align-items:flex-start;flex-direction:column}.filters{gap:15px}.search{width:100%}
+.gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px;gap:8px}.photo{min-height:180px}.caption{left:11px;bottom:12px}.caption h3{font-size:18px}.save{opacity:1;width:28px;height:28px}
+.about{padding:90px 8%}footer{padding:22px 6%;gap:10px;font-size:7px}footer span:nth-child(2){display:none}
+.viewer{padding:55px 18px}.prev{left:2px}.next{right:2px}.arrow{font-size:23px}.viewer figcaption{padding:14px 24px 0}.viewer h3{font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Finishing touches */
+.ticker{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#101213}
+.ticker-track{display:flex;align-items:center;gap:34px;width:max-content;min-width:100%;padding:18px 0;animation:tickerSlide 34s linear infinite}
+.ticker-track span{white-space:nowrap;color:#858789;font-size:8px;letter-spacing:2.1px}
+.ticker-track b{color:var(--gold);font-size:12px;font-weight:400}
+@keyframes tickerSlide{to{transform:translateX(-35%)}}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.archive-tools{display:flex;align-items:center;gap:18px;margin:0 0 18px;color:#858789;font-size:9px;letter-spacing:.8px}
+.archive-tools>span{margin-left:auto}
+.archive-tools label{display:flex;align-items:center;gap:8px;font-size:8px;letter-spacing:1.2px}
+.archive-tools select{border:0;outline:0;background:transparent;color:var(--text);font:inherit;cursor:pointer}
+.archive-tools option{background:#17191a;color:#eee}
+.saved-filter{padding:7px 12px;border:1px solid var(--line);border-radius:30px}
+.saved-filter.active{border-color:var(--gold);color:var(--gold)}
+.back-top{position:fixed;z-index:20;right:24px;bottom:24px;display:grid;place-items:center;width:39px;height:39px;border:1px solid var(--line);border-radius:50%;background:rgba(15,17,18,.86);color:var(--text);font-size:17px;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s,border-color .25s}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-top:hover{border-color:var(--gold);color:var(--gold)}
+.photo-image:focus-visible,.reel-card:focus-visible,.filter:focus-visible,.save:focus-visible,.arrow:focus-visible,.close:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+body.light .ticker{background:#dedbd3}
+body.light .ticker-track span{color:#6f7171}
+body.light .back-top{background:rgba(235,232,224,.92);color:#171819}
+@media(max-width:700px){.ticker-track{gap:24px;padding:15px 0}.archive-tools{gap:10px;flex-wrap:wrap}.archive-tools>span{margin-left:0}.back-top{right:13px;bottom:13px;width:35px;height:35px}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}

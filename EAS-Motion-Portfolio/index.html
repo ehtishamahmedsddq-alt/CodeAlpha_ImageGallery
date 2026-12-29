@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090a0b">
+  <meta name="description" content="EAS Visual Archive — every frame, every story.">
+  <title>EAS — Every Frame, Every Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="progress-line"></div>
+  <header class="header">
+    <a class="brand" href="#home">EAS<span>.</span></a>
+    <nav><a class="active" href="#home">Home</a><a href="#archive">Gallery</a><a href="#about">About</a></nav>
+    <div class="header-right"><span>INDEPENDENT VISUAL ARCHIVE</span><button id="themeToggle" aria-label="Toggle theme">◐</button></div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="grid-bg"></div><div class="glow"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i> SELECTED WORK &nbsp;·&nbsp; 2026</p>
+        <h1>Every frame,<br><em>every story.</em></h1>
+        <p class="intro">A collection of places, fleeting moments and details that deserve a second look.</p>
+        <div class="hero-actions"><a class="main-link" href="#archive">Explore the archive <b>↗</b></a><a class="quiet-link" href="#about">A little about EAS</a></div>
+        <div class="hero-meta"><span>✳ &nbsp; A PERSONAL COLLECTION</span><i></i><span>20 PHOTOGRAPHS</span><i></i><span>4 COLLECTIONS</span></div>
+      </div>
+
+      <div class="reel" id="reel">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="reel-word word-one">NATURE</span><span class="reel-word word-two">TRAVEL</span><span class="reel-word word-three">WILDLIFE</span>
+        <button class="reel-card r1" data-index="0"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=600&q=85" alt="Mountain lake"></button>
+        <button class="reel-card r2" data-index="4"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=600&q=85" alt="Forest"></button>
+        <button class="reel-card r3" data-index="12"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=85" alt="Ocean"></button>
+        <button class="reel-card r4" data-index="3"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=85" alt="Sports car"></button>
+        <button class="reel-card r5" data-index="1"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=600&q=85" alt="Mountain peaks"></button>
+        <button class="reel-card r6" data-index="2"><img src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=600&q=85" alt="Elephant"></button>
+        <button class="reel-card r7" data-index="9"><img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=600&q=85" alt="Coastal town"></button>
+        <button class="reel-card r8" data-index="16"><img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=600&q=85" alt="Green hills"></button>
+        <button class="reel-card r9" data-index="7"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=600&q=85" alt="Classic car"></button>
+        <button class="reel-card r10" data-index="14"><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=600&q=85" alt="Deer in woodland"></button>
+        <p class="reel-note">✦ &nbsp; MOVE AROUND TO EXPLORE</p>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><div><i></i></div><span class="page-no">01 <b>/</b> 03</span></div>
+    </section>
+
+    <div class="ticker" aria-label="EAS visual archive themes">
+      <div class="ticker-track"><span>PLACES WORTH REMEMBERING</span><b>✳</b><span>DETAILS THAT MATTER</span><b>✳</b><span>THE WORLD IN FRAMES</span><b>✳</b><span>PLACES WORTH REMEMBERING</span><b>✳</b><span>DETAILS THAT MATTER</span><b>✳</b></div>
+    </div>
+
+    <section class="archive" id="archive">
+      <div class="section-head"><div><p class="eyebrow">THE COLLECTION / 001—020</p><h2>Collected <em>moments.</em></h2></div><p>Different places. Different perspectives.<br>One frame at a time.</p></div>
+      <div class="controls"><div class="filters">
+        <button class="filter active" data-filter="all">All <small>20</small></button>
+        <button class="filter" data-filter="nature">Nature</button><button class="filter" data-filter="travel">Travel</button>
+        <button class="filter" data-filter="wildlife">Wildlife</button><button class="filter" data-filter="automobiles">Automobiles</button>
+      </div><label class="search">⌕ <input id="search" type="search" placeholder="Find a photograph" aria-label="Search photographs"></label></div>
+      <div class="archive-tools">
+        <button class="filter saved-filter" id="savedFilter" aria-pressed="false">Saved <small id="savedCount">0</small></button>
+        <span id="resultCount">20 photographs</span>
+        <label>ORDER <select id="sortPhotos" aria-label="Sort photographs"><option value="default">Curated</option><option value="az">A — Z</option><option value="za">Z — A</option></select></label>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <article class="photo" data-category="nature" data-title="Quiet Valley" data-place="Dolomites, Italy"><button class="photo-image"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=85" alt="Mountain lake reflected at dusk" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>01 / NATURE</span><h3>Quiet Valley</h3><small>Dolomites, Italy</small></div></article>
+        <article class="photo tall" data-category="travel" data-title="The Long Way" data-place="Iceland"><button class="photo-image"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85" alt="Mountain peaks" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>02 / TRAVEL</span><h3>The Long Way</h3><small>Iceland</small></div></article>
+        <article class="photo" data-category="wildlife" data-title="Into the Wild" data-place="African Savanna"><button class="photo-image"><img src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1000&q=85" alt="Elephant in the wild" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>03 / WILDLIFE</span><h3>Into the Wild</h3><small>African Savanna</small></div></article>
+        <article class="photo wide" data-category="automobiles" data-title="Midnight Drive" data-place="Open Road"><button class="photo-image"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85" alt="Sports car on a road" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>04 / AUTOMOBILES</span><h3>Midnight Drive</h3><small>Open Road</small></div></article>
+        <article class="photo" data-category="nature" data-title="Green Silence" data-place="Rainforest"><button class="photo-image"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=85" alt="Sunlight through forest trees" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>05 / NATURE</span><h3>Green Silence</h3><small>Rainforest</small></div></article>
+        <article class="photo" data-category="travel" data-title="Somewhere Else" data-place="Mountain Lake"><button class="photo-image"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=85" alt="Lake surrounded by mountains" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>06 / TRAVEL</span><h3>Somewhere Else</h3><small>Mountain Lake</small></div></article>
+        <article class="photo tall" data-category="wildlife" data-title="Wild Grace" data-place="Nature Reserve"><button class="photo-image"><img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=1000&q=85" alt="Fox in its habitat" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>07 / WILDLIFE</span><h3>Wild Grace</h3><small>Nature Reserve</small></div></article>
+        <article class="photo" data-category="automobiles" data-title="Classic Lines" data-place="City Streets"><button class="photo-image"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=85" alt="Classic performance car" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>08 / AUTOMOBILES</span><h3>Classic Lines</h3><small>City Streets</small></div></article>
+        <article class="photo" data-category="nature" data-title="First Light" data-place="Mountain Ridge"><button class="photo-image"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Golden light over a landscape" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>09 / NATURE</span><h3>First Light</h3><small>Mountain Ridge</small></div></article>
+        <article class="photo wide" data-category="travel" data-title="Old Streets" data-place="Italian Coast"><button class="photo-image"><img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1200&q=85" alt="Colourful coastal town" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>10 / TRAVEL</span><h3>Old Streets</h3><small>Italian Coast</small></div></article>
+        <article class="photo" data-category="wildlife" data-title="A Quiet Moment" data-place="Wild Habitat"><button class="photo-image"><img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=1000&q=85" alt="Lion resting in the wild" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>11 / WILDLIFE</span><h3>A Quiet Moment</h3><small>Wild Habitat</small></div></article>
+        <article class="photo" data-category="automobiles" data-title="The Detail" data-place="Garage Series"><button class="photo-image"><img src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?auto=format&fit=crop&w=1000&q=85" alt="Close detail of a car" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>12 / AUTOMOBILES</span><h3>The Detail</h3><small>Garage Series</small></div></article>
+        <article class="photo" data-category="nature" data-title="Blue Horizon" data-place="Open Water"><button class="photo-image"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=85" alt="Blue sea and beach" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>13 / NATURE</span><h3>Blue Horizon</h3><small>Open Water</small></div></article>
+        <article class="photo" data-category="travel" data-title="Above the Clouds" data-place="Swiss Alps"><button class="photo-image"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=85" alt="Mountain landscape" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>14 / TRAVEL</span><h3>Above the Clouds</h3><small>Swiss Alps</small></div></article>
+        <article class="photo tall" data-category="wildlife" data-title="Into the Woods" data-place="Woodland"><button class="photo-image"><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1000&q=85" alt="Deer in woodland" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>15 / WILDLIFE</span><h3>Into the Woods</h3><small>Woodland</small></div></article>
+        <article class="photo" data-category="automobiles" data-title="Built to Move" data-place="Mountain Pass"><button class="photo-image"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=85" alt="Adventure vehicle" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>16 / AUTOMOBILES</span><h3>Built to Move</h3><small>Mountain Pass</small></div></article>
+        <article class="photo" data-category="nature" data-title="Earth Tones" data-place="Highlands"><button class="photo-image"><img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=85" alt="Green hills" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>17 / NATURE</span><h3>Earth Tones</h3><small>Highlands</small></div></article>
+        <article class="photo" data-category="travel" data-title="Far From Here" data-place="The Highlands"><button class="photo-image"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Highland landscape" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>18 / TRAVEL</span><h3>Far From Here</h3><small>The Highlands</small></div></article>
+        <article class="photo" data-category="wildlife" data-title="Wild Watch" data-place="The Reserve"><button class="photo-image"><img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=1000&q=85" alt="Wild animal in nature" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>19 / WILDLIFE</span><h3>Wild Watch</h3><small>The Reserve</small></div></article>
+        <article class="photo" data-category="automobiles" data-title="Road Presence" data-place="The Open Road"><button class="photo-image"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85" alt="Modern car outdoors" loading="lazy"></button><button class="save">♡</button><div class="caption"><span>20 / AUTOMOBILES</span><h3>Road Presence</h3><small>The Open Road</small></div></article>
+      </div>
+      <p class="empty" id="empty">No photographs found. Try another search.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-logo">EAS<span>.</span></div><p class="eyebrow">A NOTE ON THE COLLECTION</p>
+      <h2>Look closer.<br><em>Stay a little.</em></h2>
+      <p>Some photographs make you stop for a moment. This is a collection of those moments — from quiet landscapes and wild places to the character of a machine on an open road.</p>
+      <a href="#home">BACK TO THE BEGINNING ↑</a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home">EAS<span>.</span></a><span>EVERY FRAME. EVERY STORY.</span><span>© 2026 EAS VISUAL ARCHIVE</span></footer>
+  <a class="back-top" href="#home" aria-label="Back to top">↑</a>
+
+  <div class="viewer" id="viewer" aria-hidden="true">
+    <button class="close" id="closeViewer" aria-label="Close">×</button><button class="arrow prev" id="prev" aria-label="Previous">←</button>
+    <figure><img id="viewerImage" alt=""><figcaption><div><span id="viewerCategory"></span><h3 id="viewerTitle"></h3></div><p id="viewerPlace"></p><span id="viewerCount"></span></figcaption></figure>
+    <button class="arrow next" id="next" aria-label="Next">→</button>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
